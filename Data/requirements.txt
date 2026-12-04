@@ -1,0 +1,7 @@
+# Optional: lets AFK Echo unpack .7z downloads (Dolphin, PCSX2, RPCS3, RetroArch)
+# without 7-Zip installed. AFK Echo also falls back to 7-Zip or Windows' tar.exe.
+py7zr>=0.20
+# Optional: smooth scaling for box art and system pictures.
+pillow>=9
+# Optional: lets AFK Echo unpack zips made with Deflate64 (common for games over 2 GB) without 7-Zip.
+zipfile-deflate64

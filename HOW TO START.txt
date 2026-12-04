@@ -1,0 +1,15 @@
+HOW TO START AFKECHO
+===================
+
+WINDOWS
+  1. If AFK Echo is still a zip file: right-click it and choose "Extract All...".
+  2. Open the extracted AFK Echo folder.
+  3. Double-click "Start AFK Echo (Windows)".
+     (The first time, it can install Python for you if it is missing.)
+     After the first start there is also an "AFK Echo" shortcut with the AFK Echo logo
+     in the same folder: double-click that from then on (or pin it to Start).
+
+MAC / LINUX
+  Open a terminal in the AFK Echo folder and run:  sh "Start AFK Echo (Mac and Linux).sh"
+
+More details are in README.md (next to this file).

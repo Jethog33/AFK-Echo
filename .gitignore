@@ -1,0 +1,17 @@
+# Made by AFK Echo while it runs (your own data, never part of the program)
+Data/cache/
+Data/temp/
+Data/unpacked/
+Data/*.log
+Data/settings.json
+Data/games.json
+Data/installed.json
+Data/.shortcut
+Data/AFK-Echo.zip
+Emulators/
+Games/
+AFK Echo.lnk
+
+# Python
+__pycache__/
+*.pyc
